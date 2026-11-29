@@ -1,0 +1,6 @@
+/dist/
+/fishcli
+audio/
+*.tmp
+assets/
+timeline.json
